@@ -1,0 +1,18 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build and run",
+            "type": "shell",
+
+            // Toute la commande d'un seul bloc — le shell interprète le &&
+            "command": "g++ '${file}' -o '${fileDirname}\\${fileBasenameNoExtension}.exe' -std=c++17 -I'C:\\msys64\\mingw64\\include' -L'C:\\msys64\\mingw64\\lib' -lsfml-graphics -lsfml-window -lsfml-system -lcurl && '${fileDirname}\\${fileBasenameNoExtension}.exe'",
+
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}

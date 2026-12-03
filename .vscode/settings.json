@@ -1,0 +1,8 @@
+{
+    "code-runner.executorMap": {
+        "cpp": "cd $dir && g++ $fileName -o C:/Users/gonza/Desktop/Projets_Perso/Communication_UART_PC_Nucleo_V_PC/src/$fileNameWithoutExt.exe -std=c++17 -I\"C:\\msys64\\mingw64\\include\" -L\"C:\\msys64\\mingw64\\lib\" -lsfml-graphics -lsfml-window -lsfml-system -lcurl && C:/Users/gonza/Desktop/Projets_Perso/Communication_UART_PC_Nucleo_V_PC/src/$fileNameWithoutExt.exe"
+    },
+
+    // Pour voir la sortie dans le terminal intégré (et pas dans l'Output panel)
+    "code-runner.runInTerminal": true
+}
